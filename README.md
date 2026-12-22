@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>ليلة كريسماس ميور — رحلة ٢٠٢٦</title>
+    <title>ليلة كريسماس ميور2027</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,700;1,700&family=Cairo:wght@400;600;700;800&family=Cormorant+Garamond:wght@400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
@@ -1216,7 +1216,7 @@
     <header class="topbar">
         <div class="brand">
             <span>🎄</span>
-            <span class="brand-label">كريسماس ميور ٢٠٢٦</span>
+            <span class="brand-label">كريسماس ميور 2027</span>
         </div>
         <nav class="stage-dots" id="stageDots" aria-label="التنقل بين المحطات"></nav>
         <button class="audio-btn" id="audioBtn" type="button">
@@ -1365,7 +1365,7 @@
 
                 <div class="nav-actions">
                     <button type="button" class="btn-secondary" data-nav="prev">→ رجوع</button>
-                    <button type="button" class="btn-primary" data-nav="next">كبسولة ٢٠٢٧ ←</button>
+                    <button type="button" class="btn-primary" data-nav="next">بتتمني اي في ٢٠٢٧ ←</button>
                 </div>
             </div>
         </section>
@@ -1439,7 +1439,7 @@
     <div id="bouquetFinale" aria-label="3D Flower Bouquet Surprise">
         <canvas id="bqCanvas"></canvas>
         <div id="bqStartOverlay">
-            <button type="button" id="bqStartBtn">افتحي الهدية ✦</button>
+            <button type="button" id="bqStartBtn">يلا بينا 😉❤️</button>
             <div id="bqStartSub">Tap to bloom ✨</div>
         </div>
         <div id="bqBanner" class="hidden">
