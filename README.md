@@ -1854,7 +1854,7 @@
                         stopGameLoop();
                         gameOverlayIcon.textContent = '🎉';
                         gameOverlayTitle.textContent = `جبتي ${gameScore} نقطة!`;
-                        gameOverlayDesc.textContent = 'عاش امزتي 😉';
+                        gameOverlayDesc.textContent = 'عاش امزتي شوفي اللي جمعتيه بقا😂😉';
                         startGameBtn.textContent = 'العب تاني';
                         gameOverlay.classList.remove('hidden');
                         const toGiftsBtn = document.getElementById('toGiftsBtn');
