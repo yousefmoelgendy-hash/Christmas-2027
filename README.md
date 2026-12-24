@@ -1245,10 +1245,10 @@
                         <line id="line-4" class="tree-line" x1="68" y1="232" x2="292" y2="232"></line>
                     </svg>
                     <button type="button" class="star-node" style="left: 50%; top: 14%;" data-star="0" aria-label="النجمة الأولى">⭐</button>
-                    <button type="button" class="star-node" style="left: 30.5%; top: 42.6%;" data-star="1" aria-label="النجمة الثانية">✦</button>
-                    <button type="button" class="star-node" style="left: 69.5%; top: 42.6%;" data-star="2" aria-label="النجمة الثالثة">✦</button>
-                    <button type="button" class="star-node" style="left: 19%; top: 77.3%;" data-star="3" aria-label="النجمة الرابعة">✧</button>
-                    <button type="button" class="star-node" style="left: 81%; top: 77.3%;" data-star="4" aria-label="النجمة الخامسة">✧</button>
+                    <button type="button" class="star-node" style="left: 30.5%; top: 42.6%;" data-star="1" aria-label="النجمة الثانية">⭐</button>
+                    <button type="button" class="star-node" style="left: 69.5%; top: 42.6%;" data-star="2" aria-label="النجمة الثالثة">⭐</button>
+                    <button type="button" class="star-node" style="left: 19%; top: 77.3%;" data-star="3" aria-label="النجمة الرابعة">⭐</button>
+                    <button type="button" class="star-node" style="left: 81%; top: 77.3%;" data-star="4" aria-label="النجمة الخامسة">⭐</button>
                 </div>
 
                 <p class="subtitle" id="starStatus" style="margin-bottom: 12px;">فاضل 5 نجوم عشان الشجرة تنور</p>
